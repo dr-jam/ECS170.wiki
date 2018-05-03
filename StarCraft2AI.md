@@ -15,11 +15,14 @@
 
 ## Blizzards's StarCraft 2 API
 * [StarCraft 2 API Official Forum](https://us.battle.net/forums/en/sc2/22814033/)
-* - API protocol buffer definitions.
+* [Blizzard's Github](https://github.com/blizzard) - All of Blizzard's git projects.\
+* [sc2client-api git repository](https://github.com/Blizzard/s2client-api) - C++ library for the StarCraft 2 API.
+* [s2client-proto git repository](https://github.com/Blizzard/s2client-proto) API protocol buffer definitions.
+* [API doc git repository](https://github.com/Blizzard/api-sc2-docs) - API documentation.
 * - C++ agent template.
 
 ## Game-Playing Bots
-* - CommandCenter bot.
+* [CommandCenter git repository](https://github.com/davechurchill/commandcenter)- The CommandCenter bot by Dave Churchill.
 
 
 ## pysc2
