@@ -13,13 +13,14 @@
 * [Unit Statistics](http://liquipedia.net/starcraft2/Unit_Statistics_(Legacy_of_the_Void)) - Table of unit statistics.
 * [Damage Calculation](http://liquipedia.net/starcraft2/Damage_Calculation) - Damage algorithm.
 
-## Blizzards's StarCraft 2 API
+## StarCraft 2 AI
 * [StarCraft 2 API Official Forum](https://us.battle.net/forums/en/sc2/22814033/)
 * [Blizzard's Github](https://github.com/blizzard) - All of Blizzard's git projects.\
 * [sc2client-api git repository](https://github.com/Blizzard/s2client-api) - C++ library for the StarCraft 2 API.
 * [s2client-proto git repository](https://github.com/Blizzard/s2client-proto) API protocol buffer definitions.
 * [API doc git repository](https://github.com/Blizzard/api-sc2-docs) - API documentation.
 * [API Python bindings](https://pypi.org/project/s2clientprotocol/) - StarCraft 2 API library for Python.
+* [StarCraft 2 AI Facebook group](https://www.facebook.com/groups/969196249883813/) - Facebook community for StarCraft 2 AI developers.
 
 ## AI Competitions
 * [AIIDE StarCraft Competition](http://www.cs.mun.ca/~dchurchill/starcraftaicomp) - The StarCraft tournament held annually at the AIIDE conference.
