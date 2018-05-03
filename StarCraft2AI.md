@@ -21,6 +21,10 @@
 * [API doc git repository](https://github.com/Blizzard/api-sc2-docs) - API documentation.
 * - C++ agent template.
 
+## AI Competitions
+* [AIIDE StarCraft Competition](http://www.cs.mun.ca/~dchurchill/starcraftaicomp) - The StarCraft tournament held annually at the AIIDE conference.
+* [SSCAIT](http://www.sscaitournament.com/) - Student StarCraft AI Tournament & Ladder
+
 ## Game-Playing Bots
 * [CommandCenter git repository](https://github.com/davechurchill/commandcenter)- The CommandCenter bot by Dave Churchill.
 
