@@ -22,3 +22,6 @@
 
 ## Real-time Strategy Game Research
 
+## Replays
+* [sc2replaystats](http://sc2replaystats.com/) - Replays and statistics on StarCraft 2 play.
+* [Spawning Tool](https://lotv.spawningtool.com/) - Replays and building orders.
