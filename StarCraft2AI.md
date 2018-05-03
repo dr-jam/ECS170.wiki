@@ -19,18 +19,19 @@
 * [sc2client-api git repository](https://github.com/Blizzard/s2client-api) - C++ library for the StarCraft 2 API.
 * [s2client-proto git repository](https://github.com/Blizzard/s2client-proto) API protocol buffer definitions.
 * [API doc git repository](https://github.com/Blizzard/api-sc2-docs) - API documentation.
-* - C++ agent template.
+* [API Python bindings](https://pypi.org/project/s2clientprotocol/) - StarCraft 2 API library for Python.
 
 ## AI Competitions
 * [AIIDE StarCraft Competition](http://www.cs.mun.ca/~dchurchill/starcraftaicomp) - The StarCraft tournament held annually at the AIIDE conference.
 * [SSCAIT](http://www.sscaitournament.com/) - Student StarCraft AI Tournament & Ladder
+* [sd2ai.net](https://sc2ai.net/Learning.php) - StarCraft 2 AI ladder.
 
 ## Game-Playing Bots
 * [CommandCenter git repository](https://github.com/davechurchill/commandcenter)- The CommandCenter bot by Dave Churchill.
 
 
 ## pysc2
-* - pysc2 project home.
+* [pysc2](https://github.com/deepmind/pysc2) - pysc2 project home.
 
 ## Real-time Strategy Game Research
 
