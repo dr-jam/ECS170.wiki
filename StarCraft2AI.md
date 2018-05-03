@@ -7,6 +7,11 @@
 * [Team Liquid](http://www.teamliquid.net/) - A major StarCraft community and esports site.
 * [Liquipedia](http://liquipedia.net/starcraft2/Main_Page) - Comprehensive StarCraft 2 information in wiki format.
 * [r/starcraft](https://www.reddit.com/r/starcraft/) - StarCraft subreddit.
+* [StarCraft 2 Terms](http://liquipedia.net/starcraft2/Definitions) - Terms and their definitions used in the StarCraft 2 communities.
+
+## Game Mechanics
+* [Unit Statistics](http://liquipedia.net/starcraft2/Unit_Statistics_(Legacy_of_the_Void)) - Table of unit statistics.
+* [Damage Calculation](http://liquipedia.net/starcraft2/Damage_Calculation) - Damage algorithm.
 
 ## Blizzards's StarCraft 2 API
 * [StarCraft 2 API Official Forum](https://us.battle.net/forums/en/sc2/22814033/)
