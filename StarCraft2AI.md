@@ -41,6 +41,9 @@
 * [Spawning Tool](https://lotv.spawningtool.com/) - Replays and building orders.
 * [GGtracker](http://ggtracker.com/landing_tour) - Replay and play analysis tool.
 
+## Replay Parsers
+* [scelight](https://github.com/icza/scelight)
+
 ## Streams
 * [Day9](https://www.youtube.com/playlist?list=PL6D20870C373B6F96)
 * [PiG](https://www.youtube.com/watch?v=iMBgp-OA9Jc&list=PLFUDU8AOevUf-8cdOzmuZ5QZqVg3A3VC6)
